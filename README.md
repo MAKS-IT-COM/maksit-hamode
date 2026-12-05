@@ -1,5 +1,8 @@
 # MaksIT.HAMode
 
+[![NuGet](https://img.shields.io/nuget/v/MaksIT.HAMode)](https://www.nuget.org/packages/MaksIT.HAMode)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE.md)
+
 Reusable high-availability runtime coordination library for MaksIT services.
 
 ![Line Coverage](https://img.shields.io/badge/Line%20Coverage-57%25-yellowgreen)

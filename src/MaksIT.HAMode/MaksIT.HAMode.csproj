@@ -8,7 +8,7 @@
     <NoWarn>$(NoWarn);CS1591</NoWarn>
 
     <PackageId>MaksIT.HAMode</PackageId>
-    <Version>1.0.9</Version>
+    <Version>1.0.10</Version>
     <Authors>Maksym Sadovnychyy</Authors>
     <Company>MAKS-IT</Company>
     <Product>MaksIT.HAMode</Product>
@@ -33,8 +33,8 @@
   <ItemGroup>
     <PackageReference Include="dotnet-etcd" Version="9.1.0" />
     <PackageReference Include="Google.Protobuf" Version="3.36.2" />
-    <PackageReference Include="MaksIT.Core" Version="1.6.14" />
-    <PackageReference Include="MaksIT.Results" Version="2.0.6" />
+    <PackageReference Include="MaksIT.Core" Version="1.6.15" />
+    <PackageReference Include="MaksIT.Results" Version="2.1.1" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.14" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
     <PackageReference Include="Npgsql" Version="10.0.3" />
@@ -48,3 +48,4 @@
   </ItemGroup>
 
 </Project>
+
