@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.11] - 2026-12-08
+
+### Changed
+
+- Sync RepoUtils 2.0 catalog schema (secretProviders, registry catalogs, BGP subnet+hostOctet).
+
+
 ## [1.0.10] - 2026-12-05
 
 ### Changed
@@ -91,4 +98,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Packaging model changed to a single distributable NuGet package: `MaksIT.HAMode`.
 - Internal projects (`Abstractions`, `PostgreSql`, `Redis`, `Etcd`) remain as source modules but are no longer individually packed.
+
 
